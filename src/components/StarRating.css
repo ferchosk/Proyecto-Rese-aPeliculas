@@ -1,0 +1,38 @@
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Display mode */
+.star-rating.display {
+  color: var(--orange);
+}
+
+.star-rating.display .empty-stars {
+  color: var(--border);
+}
+
+/* Interactive mode */
+.star-rating.interactive {
+  gap: 0.15rem;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  color: var(--border);
+  line-height: 1;
+  padding: 0;
+  transition: color 0.15s, transform 0.15s;
+}
+
+.star-btn.filled,
+.star-btn:hover {
+  color: var(--orange);
+  transform: scale(1.15);
+}
+
+.star-btn:hover ~ .star-btn {
+  color: var(--border);
+  transform: scale(1);
+}

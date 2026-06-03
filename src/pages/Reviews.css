@@ -1,0 +1,51 @@
+.reviews-page {
+  padding-bottom: 3rem;
+}
+
+.review-card-full {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+  transition: border-color 0.2s;
+}
+
+.review-card-full:hover { border-color: var(--border); }
+
+.review-movie-link {
+  color: var(--green);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  margin-bottom: 0.35rem;
+  transition: color 0.2s;
+  text-transform: uppercase;
+}
+
+.review-movie-link:hover { color: var(--green-hover); }
+
+.review-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+
+.review-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.review-text {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.review-date {
+  color: var(--border);
+  font-size: 0.75rem;
+  margin-top: 0.4rem;
+}

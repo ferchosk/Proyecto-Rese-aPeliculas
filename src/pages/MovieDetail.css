@@ -1,0 +1,138 @@
+.detail {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.detail-back {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.85rem;
+  gap: 0.3rem;
+  margin-bottom: 1.75rem;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.detail-back:hover { color: var(--green); }
+
+.detail-top {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.detail-poster {
+  border-radius: var(--radius);
+  flex-shrink: 0;
+  overflow: hidden;
+  width: 210px;
+}
+
+.detail-poster img { width: 100%; }
+
+.detail-no-poster {
+  align-items: center;
+  background: var(--bg-elevated);
+  color: var(--text-muted);
+  display: flex;
+  font-size: 0.8rem;
+  height: 315px;
+  justify-content: center;
+  width: 210px;
+}
+
+.detail-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  letter-spacing: 2px;
+  line-height: 1.1;
+  margin-bottom: 0.75rem;
+}
+
+.detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.85rem;
+}
+
+.detail-crew {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+.detail-crew strong { color: var(--text); }
+
+.detail-ratings {
+  display: flex;
+  gap: 1rem;
+  margin: 0.75rem 0;
+}
+
+.rating-badge {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rating-label {
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rating-badge.imdb .rating-value { color: #f5c518; font-weight: 600; }
+.rating-badge.users .rating-value { color: var(--orange); font-weight: 600; }
+
+.detail-plot {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  margin-top: 0.75rem;
+  max-width: 600px;
+}
+
+/* REVIEWS */
+.review-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+}
+
+.review-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.review-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.review-text {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.review-date {
+  color: var(--border);
+  font-size: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+@media (max-width: 600px) {
+  .detail-top { flex-direction: column; }
+  .detail-poster { width: 150px; }
+  .detail-no-poster { width: 150px; height: 225px; }
+}
